@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/Library/">
+    <Project Path="Barcode_DAL/XNK_DAL.csproj" Id="15075b10-ef55-41d7-bec4-e353dfc46836" />
+    <Project Path="Barcode_Services/XNK_Services.csproj" Id="5305ffe5-f626-4175-8fb8-d8904015718c" />
+  </Folder>
+  <Project Path="barcode.client/xnk.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="Barcode.Server/XNK.Server.csproj" />
+</Solution>

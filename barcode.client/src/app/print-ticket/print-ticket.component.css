@@ -1,0 +1,100 @@
+@page {
+  size: A4 portrait;
+  margin: 10mm;
+}
+
+.lien {
+  border: 1px solid #000;
+  color: #000;
+  font-size: 13px;
+  position: relative;
+  break-after: page;            /* mỗi liên một trang */
+}
+.lien:last-child {
+  break-after: auto;
+}
+
+.lien-label {
+  position: absolute;
+  top: 4px;
+  right: 8px;
+  font-size: 10px;
+  font-style: italic;
+}
+
+.tieu-de {
+  margin: 0;
+  padding: 10px 0;
+  text-align: center;
+  font-size: 22px;
+  font-weight: 700;
+  border-bottom: 1px solid #000;
+}
+
+.thong-tin > div {
+  padding: 1px 6px;
+  border-bottom: 1px solid #000;
+}
+
+/* ===== Bảng hàng ===== */
+.bang-hang {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+.bang-hang th,
+.bang-hang td {
+  border: 1px solid #000;
+  padding: 3px 6px;
+  height: 24px;
+  overflow-wrap: anywhere;
+}
+.bang-hang th {
+  text-align: center;
+  font-weight: 700;
+}
+.bang-hang th.key {
+  background: #ffff00;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;    /* giữ màu nền khi in */
+}
+.bang-hang thead { display: table-header-group; }  /* lặp tiêu đề khi sang trang */
+.bang-hang tr { break-inside: avoid; }
+.bang-hang .tong td { font-weight: 700; }
+
+.c-stt { width: 8%; }
+.c-ma { width: 20%; }
+.c-sl { width: 12%; }
+.c-ghichu { width: 26%; }
+
+.text-center { text-align: center; }
+
+/* ===== Xác nhận ===== */
+.xac-nhan p {
+  margin: 0;
+  padding: 1px 6px;
+  border-top: 1px solid #000;
+}
+
+/* ===== Khung chữ ký ===== */
+.chu-ky {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-top: 4px;
+  border-top: 1px solid #000;
+  break-inside: avoid;          /* không để khung ký bị cắt đôi giữa hai trang */
+}
+.chu-ky .o {
+  min-height: 42mm;
+  padding: 6px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.chu-ky .o:nth-child(odd)  { border-right: 1px solid #000; }
+.chu-ky .o:nth-child(n+3)  { border-top: 1px solid #000; }
+.chu-ky .ten {
+  text-transform: uppercase;
+  font-weight: 700;
+}

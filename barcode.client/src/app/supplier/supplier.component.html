@@ -1,0 +1,143 @@
+<div class="min-h-screen bg-gray-100 p-3">
+  <h4 class="uppercase bg-teal-600 rounded-lg p-2">Danh mục nhà cung cấp</h4>
+  <div class="container-fluid bg-white p-3 shadow-sm rounded-lg">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+      <input
+        type="text"
+        class="form-control form-control-sm"
+        style="max-width: 300px"
+        placeholder="Tìm theo mã, tên..."
+        (input)="onSearch($any($event.target).value)"
+      />
+      <button
+        class="btn btn-sm btn-success"
+        (click)="onAdd()"
+        *appHasPermission="'Thêm nhà cung cấp'"
+      >
+        <i class="fa-solid fa-circle-plus mr-1"></i> Thêm mới
+      </button>
+    </div>
+
+    <ag-grid-angular
+      [theme]="theme"
+      [loading]="loading"
+      domLayout="autoHeight"
+      [class.opacity-50]="loading"
+      [rowData]="rowData"
+      [columnDefs]="columnDefs"
+      [defaultColDef]="defaultColDef"
+      [suppressCellFocus]="true"
+      [overlayNoRowsTemplate]="'Không có dữ liệu'"
+      [overlayComponentParams]="'Đang tải...'"
+    ></ag-grid-angular>
+
+    <mat-paginator
+      [length]="total"
+      [pageIndex]="pageIndex"
+      [pageSize]="pageSize"
+      [pageSizeOptions]="pageSizeOptions"
+      [showFirstLastButtons]="true"
+      (page)="onPageChange($event)"
+    ></mat-paginator>
+  </div>
+</div>
+
+<ng-container *ngIf="showModal">
+  <div
+    class="modal fade show d-block"
+    tabindex="-1"
+    role="dialog"
+    (click)="closeModal()"
+  >
+    <div
+      class="modal-dialog modal-dialog-centered modal-md"
+      (click)="$event.stopPropagation()"
+    >
+      <div class="modal-content p-2">
+        <div class="modal-header">
+          <h6 class="modal-title">
+            {{ editingId ? "Sửa nhà cung cấp" : "Thêm nhà cung cấp" }}
+          </h6>
+          <button
+            type="button"
+            class="btn-close"
+            (click)="closeModal()"
+          ></button>
+        </div>
+
+        <div class="modal-body p-4">
+          <div class="mb-2 flex gap-2">
+            <div class="col-md-6">
+              <label class="form-label mb-1">Mã NCC</label>
+              <input
+                type="text"
+                required
+                class="form-control form-control-sm"
+                maxlength="50"
+                autocomplete="off"
+                [(ngModel)]="codeInput"
+              />
+            </div>
+
+            <div class="col-md-6">
+              <label class="form-label mb-1">Tên NCC</label>
+              <input
+                type="text"
+                required
+                class="form-control form-control-sm"
+                maxlength="200"
+                autocomplete="off"
+                [(ngModel)]="nameInput"
+              />
+            </div>
+          </div>
+          <div class="mb-2 flex gap-2">
+            <div class="col-md-8">
+              <label class="form-label mb-1">Địa chỉ</label>
+              <input
+                type="text"
+                class="form-control form-control-sm"
+                maxlength="255"
+                autocomplete="off"
+                [(ngModel)]="addressInput"
+              />
+            </div>
+
+            <div class="col-md-4">
+              <label class="form-label mb-1">Số điện thoại</label>
+              <input
+                type="text"
+                class="form-control form-control-sm"
+                maxlength="50"
+                autocomplete="off"
+                [(ngModel)]="phoneInput"
+              />
+            </div>
+          </div>
+          <div class="text-danger small" *ngIf="modalError">
+            <i class="fa-solid fa-circle-exclamation"></i> {{ modalError }}
+          </div>
+        </div>
+
+        <div class="modal-footer py-2">
+          <button
+            type="button"
+            class="btn btn-danger"
+            (click)="closeModal()"
+            [disabled]="saving"
+          >
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+          <button
+            type="button"
+            class="btn btn-success"
+            (click)="saveSupplier()"
+            [disabled]="saving">
+            <i class="fa-solid fa-floppy-disk"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="modal-backdrop fade show"></div>
+</ng-container>

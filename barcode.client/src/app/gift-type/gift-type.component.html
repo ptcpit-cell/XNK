@@ -1,0 +1,70 @@
+<div class="min-h-screen bg-gray-100 p-3">
+    <h4 class="uppercase bg-teal-600 rounded-lg p-2"> Danh mục loại quà tặng</h4>
+  <div class="bg-white shadow-sm rounded-lg p-2">
+    <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-3">
+      <input
+        type="text"
+        class="form-control form-control-sm"
+        style="max-width: 300px"
+        placeholder="Tìm theo tên loại quà..."
+        (input)="onSearch($any($event.target).value)"
+      />
+
+      <!-- Nút Thêm mới đổi thành ô nhập + Lưu/Hủy ngay tại chỗ -->
+      <div class="d-flex align-items-center gap-1">
+        <button *ngIf="!adding; else addBox" class="btn btn-sm btn-success" (click)="startAdd()">
+          <i class="fa-solid fa-circle-plus mr-1"></i> Thêm mới
+        </button>
+
+        <ng-template #addBox>
+          <input
+            #newInput
+            type="text"
+            class="form-control form-control-sm"
+            style="width: 240px"
+            maxlength="100"
+            autocomplete="off"
+            placeholder="Nhập tên loại quà..."
+            [(ngModel)]="newName"
+            [disabled]="savingNew"
+            (keydown.enter)="saveNew()"
+            (keydown.escape)="cancelAdd()"
+          />
+          <button
+            class="btn btn-sm btn-success"
+            title="Lưu"
+            [disabled]="!newName.trim() || savingNew"
+            (click)="saveNew()"
+          >
+            <i class="fa-solid fa-floppy-disk"></i>
+          </button>
+          <button class="btn btn-sm btn-danger" title="Hủy" [disabled]="savingNew" (click)="cancelAdd()">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </ng-template>
+      </div>
+    </div>
+
+    <ag-grid-angular
+      style="width: 100%"
+      domLayout="autoHeight"
+      [class.opacity-50]="loading"
+      [theme]="theme"
+      [rowData]="rowData"
+      [columnDefs]="columnDefs"
+      [defaultColDef]="defaultColDef"
+      [suppressCellFocus]="true"
+      [overlayNoRowsTemplate]="'Không có dữ liệu'"
+      (gridReady)="onGridReady($event)"
+    ></ag-grid-angular>
+
+    <mat-paginator
+      [length]="total"
+      [pageIndex]="pageIndex"
+      [pageSize]="pageSize"
+      [pageSizeOptions]="pageSizeOptions"
+      [showFirstLastButtons]="true"
+      (page)="onPageChange($event)"
+    ></mat-paginator>
+  </div>
+</div>

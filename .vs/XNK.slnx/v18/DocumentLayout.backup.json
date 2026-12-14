@@ -1,0 +1,123 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Code\\Barcode\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5305FFE5-F626-4175-8FB8-D8904015718C}|Barcode_Services\\XNK_Services.csproj|d:\\code\\barcode\\barcode_services\\services\\gifts\\igiftservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5305FFE5-F626-4175-8FB8-D8904015718C}|Barcode_Services\\XNK_Services.csproj|solutionrelative:barcode_services\\services\\gifts\\igiftservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5305FFE5-F626-4175-8FB8-D8904015718C}|Barcode_Services\\XNK_Services.csproj|d:\\code\\barcode\\barcode_services\\ef\\gift.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5305FFE5-F626-4175-8FB8-D8904015718C}|Barcode_Services\\XNK_Services.csproj|solutionrelative:barcode_services\\ef\\gift.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5305FFE5-F626-4175-8FB8-D8904015718C}|Barcode_Services\\XNK_Services.csproj|d:\\code\\barcode\\barcode_services\\services\\gifts\\giftservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5305FFE5-F626-4175-8FB8-D8904015718C}|Barcode_Services\\XNK_Services.csproj|solutionrelative:barcode_services\\services\\gifts\\giftservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DC9357F-03AB-3CA0-CDF7-17193F804B97}|Barcode.Server\\XNK.Server.csproj|d:\\code\\barcode\\barcode.server\\controllers\\giftcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DC9357F-03AB-3CA0-CDF7-17193F804B97}|Barcode.Server\\XNK.Server.csproj|solutionrelative:barcode.server\\controllers\\giftcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DC9357F-03AB-3CA0-CDF7-17193F804B97}|Barcode.Server\\XNK.Server.csproj|d:\\code\\barcode\\barcode.server\\controllers\\commoncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DC9357F-03AB-3CA0-CDF7-17193F804B97}|Barcode.Server\\XNK.Server.csproj|solutionrelative:barcode.server\\controllers\\commoncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5305FFE5-F626-4175-8FB8-D8904015718C}|Barcode_Services\\XNK_Services.csproj|d:\\code\\barcode\\barcode_services\\services\\stockbalance\\stockbalanceservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5305FFE5-F626-4175-8FB8-D8904015718C}|Barcode_Services\\XNK_Services.csproj|solutionrelative:barcode_services\\services\\stockbalance\\stockbalanceservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IGiftServices.cs",
+              "DocumentMoniker": "D:\\Code\\Barcode\\Barcode_Services\\Services\\Gifts\\IGiftServices.cs",
+              "RelativeDocumentMoniker": "Barcode_Services\\Services\\Gifts\\IGiftServices.cs",
+              "ToolTip": "D:\\Code\\Barcode\\Barcode_Services\\Services\\Gifts\\IGiftServices.cs",
+              "RelativeToolTip": "Barcode_Services\\Services\\Gifts\\IGiftServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T01:32:16.462Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GiftServices.cs",
+              "DocumentMoniker": "D:\\Code\\Barcode\\Barcode_Services\\Services\\Gifts\\GiftServices.cs",
+              "RelativeDocumentMoniker": "Barcode_Services\\Services\\Gifts\\GiftServices.cs",
+              "ToolTip": "D:\\Code\\Barcode\\Barcode_Services\\Services\\Gifts\\GiftServices.cs",
+              "RelativeToolTip": "Barcode_Services\\Services\\Gifts\\GiftServices.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAkwF8AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T01:17:28.376Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Gift.cs",
+              "DocumentMoniker": "D:\\Code\\Barcode\\Barcode_Services\\EF\\Gift.cs",
+              "RelativeDocumentMoniker": "Barcode_Services\\EF\\Gift.cs",
+              "ToolTip": "D:\\Code\\Barcode\\Barcode_Services\\EF\\Gift.cs",
+              "RelativeToolTip": "Barcode_Services\\EF\\Gift.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAA3wCcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-07T03:42:00.168Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StockBalanceServices.cs",
+              "DocumentMoniker": "D:\\Code\\Barcode\\Barcode_Services\\Services\\StockBalance\\StockBalanceServices.cs",
+              "RelativeDocumentMoniker": "Barcode_Services\\Services\\StockBalance\\StockBalanceServices.cs",
+              "ToolTip": "D:\\Code\\Barcode\\Barcode_Services\\Services\\StockBalance\\StockBalanceServices.cs",
+              "RelativeToolTip": "Barcode_Services\\Services\\StockBalance\\StockBalanceServices.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwAwAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-03T07:41:26.536Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GiftController.cs",
+              "DocumentMoniker": "D:\\Code\\Barcode\\Barcode.Server\\Controllers\\GiftController.cs",
+              "RelativeDocumentMoniker": "Barcode.Server\\Controllers\\GiftController.cs",
+              "ToolTip": "D:\\Code\\Barcode\\Barcode.Server\\Controllers\\GiftController.cs",
+              "RelativeToolTip": "Barcode.Server\\Controllers\\GiftController.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAAAGUAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-29T06:07:54.859Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CommonController.cs",
+              "DocumentMoniker": "D:\\Code\\Barcode\\Barcode.Server\\Controllers\\CommonController.cs",
+              "RelativeDocumentMoniker": "Barcode.Server\\Controllers\\CommonController.cs",
+              "ToolTip": "D:\\Code\\Barcode\\Barcode.Server\\Controllers\\CommonController.cs",
+              "RelativeToolTip": "Barcode.Server\\Controllers\\CommonController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-22T02:40:02.182Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

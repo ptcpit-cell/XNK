@@ -1,0 +1,32 @@
+<div class="min-h-screen bg-gray-100 p-3">
+  <div class="phieu-tabs" role="tablist">
+    <button
+      type="button"
+      role="tab"
+      class="phieu-tab"
+      [class.active]="activeTab === 'xuat'"
+      (click)="activeTab = 'xuat'"
+    >
+      Xuất kho
+    </button>
+    <button
+      type="button"
+      role="tab"
+      class="phieu-tab"
+      [class.active]="activeTab === 'nhap'"
+      (click)="activeTab = 'nhap'"
+    >
+      Nhập kho
+    </button>
+  </div>
+  <div class="container-fluid bg-white shadow-sm rounded-lg mt-2.5">
+    <div *ngIf="activeTab === 'xuat'" class="p-3 text-gray-500">
+      Nội dung phiếu xuất kho
+      <!-- mở sang in phiếu thuộc component print-ticket -->
+      <button type="button" (click)="printTicket($event)" class="btn btn-primary" *appHasPermission="'In phiếu xuất nhập'">In phiếu</button>
+    </div>
+    <div *ngIf="activeTab === 'nhap'" class="p-3 text-gray-500">
+      Nội dung phiếu nhập kho
+    </div>
+  </div>
+</div>

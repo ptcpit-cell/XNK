@@ -1,0 +1,84 @@
+<div class="p-3">
+  <button
+    class="btn btn-primary mb-3"
+    ngxPrint
+    [printSectionId]="printSectionId"
+    [printTitle]="printTitle"
+    [useExistingCss]="useExistingCss"
+  >
+    <i class="fa-solid fa-print"></i> In phiếu
+  </button>
+
+  <div [id]="printSectionId" *ngIf="phieu as p">
+    <section class="lien" *ngFor="let lien of liens">
+      <div class="lien-label">{{ lien }}</div>
+      <h1 class="tieu-de">BIÊN BẢN GIAO NHẬN NỘI BỘ</h1>
+
+      <div class="thong-tin">
+        <div>Ngày {{ p.ngay | date: 'dd/MM/yyyy' }}</div>
+        <div><b>Bên giao: {{ p.tenBenGiao }}</b></div>
+        <div>Đơn vị: {{ p.chiNhanhGiao }}</div>
+        <div><b>Bên nhận: {{ p.tenBenNhan }}</b></div>
+        <div>Đơn vị: {{ p.chiNhanhNhan }}</div>
+        <div>Ghi chú: {{ p.ghiChu }}</div>
+        <div>Hai bên cùng nhau thống nhất số lượng giao hàng như sau:</div>
+      </div>
+
+      <table class="bang-hang">
+        <thead>
+          <tr>
+            <th class="c-stt">STT</th>
+            <th class="c-ma key">MÃ QUÀ</th>
+            <th class="c-ten key">TÊN QUÀ</th>
+            <th class="c-sl">SỐ LƯỢNG</th>
+            <th class="c-ghichu">GHI CHÚ</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let l of p.lines; let i = index">
+            <td class="text-center">{{ i + 1 }}</td>
+            <td>{{ l.maQua }}</td>
+            <td>{{ l.tenQua }}</td>
+            <td class="text-center">{{ l.soLuong }}</td>
+            <td>{{ l.ghiChu }}</td>
+          </tr>
+          <tr class="tong">
+            <td colspan="3" class="text-center">TỔNG</td>
+            <td class="text-center">{{ tongSoLuong }}</td>
+            <td></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="xac-nhan">
+        <p>
+          Xác nhận đã đọc và nhận đủ và đúng chủng loại và đủ số lượng hàng như
+          trên. Các bên đồng ý, thống nhất ký tên.
+        </p>
+        <p>
+          Biên bản được lập thành 02 bản, mỗi bên giữ 01 bản có giá trị pháp lý
+          như nhau.
+        </p>
+      </div>
+
+      <div class="chu-ky">
+        <div class="o">
+          <b>BÊN GIAO</b>
+          <span class="ten">{{ p.tenBenGiao }}</span>
+        </div>
+        <div class="o">
+          <b>BÊN NHẬN</b>
+          <span class="ten">{{ p.tenBenNhan }}</span>
+        </div>
+        <div class="o">
+          <b>BÊN VẬN CHUYỂN (NẾU CÓ)</b>
+          <span class="ten"></span>
+        </div>
+        <div class="o">
+          <b>NGƯỜI LẬP PHIẾU</b>
+          <span class="ten">{{ p.nguoiLapPhieu }}</span>
+        </div>
+      </div>
+    </section>
+  </div>
+</div>

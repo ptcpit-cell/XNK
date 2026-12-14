@@ -1,0 +1,13 @@
+D:\Code\Barcode\Barcode_DAL\bin\Debug\net10.0\XNK_DAL.deps.json
+D:\Code\Barcode\Barcode_DAL\bin\Debug\net10.0\XNK_DAL.dll
+D:\Code\Barcode\Barcode_DAL\bin\Debug\net10.0\XNK_DAL.pdb
+D:\Code\Barcode\Barcode_DAL\obj\Debug\net10.0\XNK_DAL.csproj.AssemblyReference.cache
+D:\Code\Barcode\Barcode_DAL\obj\Debug\net10.0\XNK_DAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\Code\Barcode\Barcode_DAL\obj\Debug\net10.0\XNK_DAL.AssemblyInfoInputs.cache
+D:\Code\Barcode\Barcode_DAL\obj\Debug\net10.0\XNK_DAL.AssemblyInfo.cs
+D:\Code\Barcode\Barcode_DAL\obj\Debug\net10.0\XNK_DAL.csproj.CoreCompileInputs.cache
+D:\Code\Barcode\Barcode_DAL\obj\Debug\net10.0\XNK_DAL.dll
+D:\Code\Barcode\Barcode_DAL\obj\Debug\net10.0\refint\XNK_DAL.dll
+D:\Code\Barcode\Barcode_DAL\obj\Debug\net10.0\XNK_DAL.pdb
+D:\Code\Barcode\Barcode_DAL\obj\Debug\net10.0\ref\XNK_DAL.dll
+D:\Code\Barcode\Barcode_DAL\obj\Debug\net10.0\XNK_DAL.csproj.Up2Date

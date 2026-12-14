@@ -1,0 +1,126 @@
+<div class="min-h-screen bg-gray-100 p-3">
+  <h4 class="uppercase bg-teal-600 rounded-lg p-2">Danh mục kho</h4>
+  <div class="container-fluid bg-white p-3 shadow-sm rounded-lg">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+      <input
+        type="text"
+        class="form-control form-control-sm"
+        style="max-width: 300px"
+        placeholder="Tìm theo mã, tên..."
+        (input)="onSearch($event.target.value)"
+      />
+      <button class="btn btn-sm btn-success" (click)="onAdd()" *appHasPermission="'Thêm kho'">
+        <i class="fa-solid fa-circle-plus mr-1"></i> Thêm mới
+      </button>
+    </div>
+
+    <ag-grid-angular
+      [theme]="theme"
+      [loading]="loading"
+      domLayout="autoHeight"
+      [class.opacity-50]="loading"
+      [rowData]="rowData"
+      [columnDefs]="columnDefs"
+      [defaultColDef]="defaultColDef"
+      [suppressCellFocus]="true"
+      [overlayNoRowsTemplate]="'Không có dữ liệu'"
+      [overlayComponentParams]="'Đang tải...'"
+    ></ag-grid-angular>
+
+    <mat-paginator
+      [length]="total"
+      [pageIndex]="pageIndex"
+      [pageSize]="pageSize"
+      [pageSizeOptions]="pageSizeOptions"
+      [showFirstLastButtons]="true"
+      (page)="onPageChange($event)"
+    ></mat-paginator>
+  </div>
+</div>
+
+<ng-container *ngIf="showModal">
+  <div
+    class="modal fade show d-block"
+    tabindex="-1"
+    role="dialog"
+    (click)="closeModal()"
+  >
+    <div
+      class="modal-dialog modal-dialog-centered modal-sm"
+      (click)="$event.stopPropagation()"
+    >
+      <div class="modal-content">
+        <div class="modal-header py-2">
+          <h6 class="modal-title">{{ editingId ? "Sửa kho" : "Thêm kho" }}</h6>
+          <button
+            type="button"
+            class="btn-close"
+            (click)="closeModal()"
+          ></button>
+        </div>
+
+        <div class="modal-body">
+          <div class="mb-2">
+            <label class="form-label mb-1">Mã kho</label>
+            <input
+              type="text"
+              required
+              class="form-control form-control-sm"
+              maxlength="50"
+              autocomplete="off"
+              [(ngModel)]="codeInput"
+            />
+          </div>
+
+          <div class="mb-2">
+            <label class="form-label mb-1">Tên kho</label>
+            <input
+              type="text"
+              required
+              class="form-control form-control-sm"
+              maxlength="200"
+              autocomplete="off"
+              [(ngModel)]="nameInput"
+            />
+          </div>
+
+          <div class="mb-2" *appHasPermission="'Chọn chi nhánh'">
+            <label class="form-label mb-1">Chi nhánh</label>
+            <select
+              class="form-select form-select-sm"
+              [(ngModel)]="chiNhanhInput"
+            >
+              <option [ngValue]="null">Chọn chi nhánh</option>
+              <option *ngFor="let cn of listChiNhanh" [ngValue]="cn.chiNhanhId">
+                {{ cn.maChiNhanh }} - {{ cn.tenChiNhanh }}
+              </option>
+            </select>
+          </div>
+
+          <div class="text-danger small" *ngIf="modalError">
+            <i class="fa-solid fa-circle-exclamation"></i> {{ modalError }}
+          </div>
+        </div>
+
+        <div class="modal-footer py-2">
+          <button
+            type="button"
+            class="btn btn-danger"
+            (click)="closeModal()"
+            [disabled]="saving"
+          >
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+          <button
+            type="button"
+            class="btn btn-success"
+            (click)="saveWarehouse()"
+            [disabled]="saving">
+            <i class="fa-solid fa-floppy-disk"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="modal-backdrop fade show"></div>
+</ng-container>

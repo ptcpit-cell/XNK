@@ -1,0 +1,17 @@
+D:\Code\Barcode\Barcode_Services\bin\Debug\net10.0\Barcode_Services.deps.json
+D:\Code\Barcode\Barcode_Services\bin\Debug\net10.0\Barcode_Services.runtimeconfig.json
+D:\Code\Barcode\Barcode_Services\bin\Debug\net10.0\Barcode_Services.dll
+D:\Code\Barcode\Barcode_Services\bin\Debug\net10.0\Barcode_Services.pdb
+D:\Code\Barcode\Barcode_Services\bin\Debug\net10.0\Barcode_DAL.dll
+D:\Code\Barcode\Barcode_Services\bin\Debug\net10.0\Barcode_DAL.pdb
+D:\Code\Barcode\Barcode_Services\obj\Debug\net10.0\Barcode_Services.csproj.AssemblyReference.cache
+D:\Code\Barcode\Barcode_Services\obj\Debug\net10.0\Barcode_Services.GeneratedMSBuildEditorConfig.editorconfig
+D:\Code\Barcode\Barcode_Services\obj\Debug\net10.0\Barcode_Services.AssemblyInfoInputs.cache
+D:\Code\Barcode\Barcode_Services\obj\Debug\net10.0\Barcode_Services.AssemblyInfo.cs
+D:\Code\Barcode\Barcode_Services\obj\Debug\net10.0\Barcode_Services.csproj.CoreCompileInputs.cache
+D:\Code\Barcode\Barcode_Services\obj\Debug\net10.0\Barcode_.B0BA74E8.Up2Date
+D:\Code\Barcode\Barcode_Services\obj\Debug\net10.0\Barcode_Services.dll
+D:\Code\Barcode\Barcode_Services\obj\Debug\net10.0\refint\Barcode_Services.dll
+D:\Code\Barcode\Barcode_Services\obj\Debug\net10.0\Barcode_Services.pdb
+D:\Code\Barcode\Barcode_Services\obj\Debug\net10.0\Barcode_Services.genruntimeconfig.cache
+D:\Code\Barcode\Barcode_Services\obj\Debug\net10.0\ref\Barcode_Services.dll
