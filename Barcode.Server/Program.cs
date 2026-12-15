@@ -15,7 +15,7 @@ using static XNK_DAL.DapperContext.DapperContext;
 
 var builder = WebApplication.CreateBuilder(args);
 var jwtSettings = builder.Configuration.GetSection("JwtSettings");
-var key = Encoding.ASCII.GetBytes(jwtSettings["Key"] ?? "ptc_cap_ma_nhan_vien_by_tran_gia_huy");
+var key = Encoding.ASCII.GetBytes(jwtSettings["Key"] ?? "");
 // Add services to the container.
 SqlMapper.AddTypeHandler(new SqlTimeOnlyTypeHandler()); // Đăng ký SqlTimeOnlyTypeHandler để xử lý kiểu dữ liệu TimeOnly
 var connectionString = builder.Configuration.GetConnectionString("DefaultConnection")
